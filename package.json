@@ -1,0 +1,27 @@
+{
+  "name": "@rabbx/colors",
+  "version": "1.0.0",
+  "type": "module",
+  "module":"./dist/index.js",
+  "main":"./dist/index.js",
+  "types":"./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import":"./dist/index.js",
+      "default":"./dist/index.js",
+      "types":"./dist/index.d.ts"
+    }
+  },
+  "scripts":{
+    "build":"bun build index.js --outdir dist --format esm --minify"
+  },
+  "description": "Fast, tiny, universal terminal colors",
+  "keywords": ["color", "terminal", "ansi", "cli"],
+  "license": "MIT",
+  "homepage": "https://github.com/rabbxdev/colors",
+  "repository":{
+    "type":"git",
+     "url": "https://github.com/rabbxdev/colors"
+  },
+  "files":["readme.md","licence.md","dist","index.d.ts"]
+}
